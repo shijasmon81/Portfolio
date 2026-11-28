@@ -1,101 +1,439 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shijasmon H</title>
+  <title>Shijasmon H — AI Engineer</title>
+  <meta name="description" content="Shijasmon H — AI Engineer building agentic AI, LLM and RAG systems for enterprise operations on AWS, LangGraph and MCP." />
+  <meta name="theme-color" content="#05070f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shijasmon H — AI Engineer" />
+  <meta property="og:description" content="Agentic AI, LLMs & RAG for enterprise operations · AWS · LangGraph · MCP" />
+  <meta property="og:url" content="https://shijasmon81.github.io/Portfolio/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305070f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='url(%23g)'%3ESH%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
+  <script>
+    // Apply saved theme before first paint to avoid a flash
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    document.documentElement.classList.add('js');
+  </script>
 </head>
 <body>
 
-<canvas id="bg"></canvas>
+<canvas id="bg" aria-hidden="true"></canvas>
 
-<header class="hero">
-  <h1 class="glow">Shijasmon H</h1>
-  <p class="subtitle">AI/ML Engineer • GenAI • MLOps • AWS</p>
-  <div class="hero-actions">
-    <a class="btn primary" href="mailto:shijasmonh@gmail.com">Contact</a>
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo" aria-label="Home">SH<span>.</span></a>
+    <div class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme">
+        <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
-</header>
+</nav>
 
-<section class="about reveal">
-  <h2>About</h2>
-  <p>
-    AI Engineer focused on building production-grade AI systems across machine learning, generative AI, 
-    and cloud-native platforms. I specialize in RAG architectures, agentic AI workflows using LangChain and LangGraph, 
-    deep learning models, and scalable MLOps pipelines on AWS.
-  </p>
-</section>
+<main id="top">
 
-<section class="timeline reveal">
-  <h2>Experience</h2>
-  <div class="line"></div>
-
-  <div class="event left">
-    <h3>AI Engineer — CodvikScribe</h3>
-    <span>DEC 2025 – Present</span>
-    <p>Deep learning models, CNN systems, NLP apps, forecasting models, and CDS pipelines. </p>
-  </div>
-
-  <div class="event right">
-    <h3>Assistant Systems Engineer — TCS</h3>
-    <span>OCT 2022 – DEC 2025</span>
-    <p>Building AI platforms, GenAI systems, and data-driven platforms.</p>
-  </div>
-</section>
-
-<section class="skills reveal">
-  <h2>Expertise</h2>
-  <div class="skill-box">
-    <span>Machine Learning</span>
-    <span>Deep Learning</span>
-    <span>GenAI</span>
-    <span>LLMs</span>
-    <span>RAG</span>
-    <span>Fine Tuning</span>
-    <span>LangChain</span>
-    <span>LangGraph</span>
-    <span>Vector DB</span>
-    <span>MLOps</span>
-    <span>Docker</span>
-    <span>AWS</span>
-  </div>
-</section>
-
-<section class="projects reveal">
-  <h2>AI Projects</h2>
-  <div class="grid">
-
-    <div class="card float">
-      <h3>Clinical Decision Support AI</h3>
-      <p>LLM + RAG drug recommendation engine using patient data & interactions.</p>
-      <small>FastAPI • OpenSearch • LLaMA</small>
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <p class="eyebrow mono"><span class="dot"></span> Al Khobar, Saudi Arabia · Open to connect</p>
+    <h1>Shijasmon H</h1>
+    <p class="hero-role">AI Engineer <span>·</span> Agentic AI <span>·</span> LLMs &amp; RAG</p>
+    <p class="hero-lead">
+      I design and build AI systems end to end — from model fundamentals and backend
+      services to production platforms that businesses run on every day.
+    </p>
+    <div class="hero-actions">
+      <a class="btn primary" href="mailto:shijasmon285@gmail.com">Get in touch</a>
+      <a class="btn ghost" href="#work">See my work</a>
+    </div>
+    <div class="hero-social">
+      <a href="https://www.linkedin.com/in/shijasmon-h/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+      <a href="https://github.com/shijasmon81" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+      </a>
+      <a href="mailto:shijasmon285@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+      </a>
     </div>
 
-    <div class="card float">
-      <h3>Demand Forecasting Platform</h3>
-      <p>Multivariate AI forecasting using LSTM & XGBoost.</p>
-      <small>TensorFlow • AWS</small>
+    <dl class="stats">
+      <div><dt>Experience</dt><dd>4+ yrs</dd></div>
+      <div><dt>Department AI agents</dt><dd>7+</dd></div>
+    </dl>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section reveal">
+    <div class="section-head">
+      <h2>About</h2>
     </div>
-
-    <div class="card float">
-      <h3>GenAI RAG App</h3>
-      <p>Conversational AI with ANN search & document ingestion.</p>
-      <small>HuggingFace • Docker • React</small>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm an AI Engineer with 4+ years across the full AI stack — machine learning, deep
+          learning, reinforcement learning, NLP and generative AI — taking systems from model
+          fundamentals to production platforms that businesses run on every day.
+        </p>
+        <p>
+          What drives me is AI that goes beyond assisting. I build systems where
+          <strong>AI takes responsible action</strong>: agents that carry out real business tasks with
+          validation and safety checks built in, and models that turn data into decisions — from
+          sentiment analysis to business and financial analysis.
+        </p>
+        <p>
+          I work <strong>AI-first</strong>, lead AI engineering teams and mentor developers. Currently
+          pursuing an <strong>MBA in Artificial Intelligence</strong>.
+        </p>
+      </div>
+      <ul class="focus">
+        <li>
+          <span class="focus-icon" aria-hidden="true">◈</span>
+          <div><strong>Agentic AI</strong><p>Agents that take responsible action — multi-agent orchestration, MCP tools, validation &amp; safety layers</p></div>
+        </li>
+        <li>
+          <span class="focus-icon" aria-hidden="true">◇</span>
+          <div><strong>Machine &amp; Deep Learning</strong><p>Neural networks, CNNs, Transformers, GANs and reinforcement learning — from training to deployment</p></div>
+        </li>
+        <li>
+          <span class="focus-icon" aria-hidden="true">◆</span>
+          <div><strong>NLP &amp; Language AI</strong><p>LLMs, RAG, sentiment analysis and structured information extraction</p></div>
+        </li>
+        <li>
+          <span class="focus-icon" aria-hidden="true">◇</span>
+          <div><strong>AI for Business Analysis</strong><p>Turning enterprise data into insight and decisions across sales, finance and operations</p></div>
+        </li>
+      </ul>
     </div>
+  </section>
 
-  </div>
-</section>
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section reveal">
+    <div class="section-head">
+      <h2>Experience</h2>
+    </div>
+    <ol class="timeline">
+      <li class="event">
+        <div class="event-meta mono">
+          <span>Jun 2026 — Present</span>
+          <span class="loc">Saudi Arabia</span>
+        </div>
+        <div class="event-body">
+          <h3>Artificial Intelligence Engineer</h3>
+          <p class="org">Five Moons Company Ltd.</p>
+          <p class="event-summary">Architect and lead delivery of the company's in-house agentic AI platform, used daily by sales, finance and operations teams across branches.</p>
+          <ul class="bullets">
+            <li>Architected department AI agents — sales, finance, auditing, inventory, procurement, HR, admin and more — coordinated by a central orchestrator on LangGraph and AWS Bedrock.</li>
+            <li>Built an action-taking productivity assistant that carries out tasks across company systems on the user's behalf, not just answering questions.</li>
+            <li>Designed a secured SAP Business One gateway as an MCP server — the single path for agents to read and write ERP data — plus MCP servers for email, Slack, payments, documents and BI.</li>
+            <li>Built reliability into every AI flow: validated structured outputs, multi-region LLM fallback, automatic retries when the ERP is down, and cost-based model selection.</li>
+            <li>Reconciled AI-reported finance figures against the ERP database to within 0.002%.</li>
+            <li>Set the release process on AWS and Docker: test environment first, pre-deploy backups and merge-request reviews.</li>
+          </ul>
+          <ul class="stack mono"><li>LangGraph</li><li>AWS Bedrock</li><li>MCP</li><li>SAP B1</li><li>Docker</li></ul>
+        </div>
+      </li>
 
-<footer>
-  <p>© 2026 Shijasmon H </p>
-  <p>
-    <a href="https://www.linkedin.com/in/shijasmon-h-26533918b/" style="color:#60a5fa">LinkedIn</a> | 
-    <a href="https://github.com/shijasmon81" style="color:#60a5fa">GitHub</a>
+      <li class="event">
+        <div class="event-meta mono">
+          <span>Dec 2025 — Present</span>
+          <span class="loc">Coimbatore, India</span>
+        </div>
+        <div class="event-body">
+          <h3>Lead AI Engineer</h3>
+          <p class="org">CodvikScribe</p>
+          <p class="event-summary">Lead the architecture and delivery of Generative AI products — including InstaSync, Spot and Rehomed.</p>
+          <ul class="bullets">
+            <li>Architect LLM, RAG and multi-agent LangGraph solutions, from stakeholder requirements through to production on AWS.</li>
+            <li>Design async backends with FastAPI, Celery and Redis for high-concurrency, long-running inference workloads.</li>
+            <li>Own RAG quality end to end: chunking strategy, metadata filtering, reranking and token-efficient context construction.</li>
+            <li>Build in reliability and explainability with structured prompts, confidence scoring and safety rule checks.</li>
+            <li>Established technical design standards and reusable component templates adopted across all projects; lead sprint planning and mentor engineers.</li>
+          </ul>
+          <ul class="stack mono"><li>LangGraph</li><li>FastAPI</li><li>Celery</li><li>Redis</li><li>Elasticsearch</li><li>AWS</li></ul>
+        </div>
+      </li>
+
+      <li class="event">
+        <div class="event-meta mono">
+          <span>Mar 2023 — Dec 2025</span>
+          <span class="loc">Mumbai, India</span>
+        </div>
+        <div class="event-body">
+          <h3>Assistant System Engineer</h3>
+          <p class="org">Tata Consultancy Services</p>
+          <ul class="bullets">
+            <li>Designed and maintained Python REST APIs and microservices (FastAPI, Django) for enterprise and banking clients.</li>
+            <li>Built secure, scalable endpoints for process automation, data processing and third-party integrations, incorporating RAG and AI agents.</li>
+            <li>Developed AI-driven microservices for information extraction, validation and workflow optimisation using LLMs, vector databases and embedding retrieval.</li>
+            <li>Optimised APIs for high-volume, low-latency traffic and resolved production issues under strict SLAs.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="event">
+        <div class="event-meta mono">
+          <span>Oct 2022 — Feb 2023</span>
+          <span class="loc">Chennai, India</span>
+        </div>
+        <div class="event-body">
+          <h3>Graduate Trainee</h3>
+          <p class="org">Tata Consultancy Services</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work" class="section reveal">
+    <div class="section-head">
+      <h2>Selected Work</h2>
+    </div>
+    <div class="grid">
+      <article class="card featured">
+        <div class="card-top">
+          <span class="card-index mono">Five Moons</span>
+          <span class="card-label mono">Agentic AI · Production</span>
+        </div>
+        <h3>Enterprise Agentic AI Platform</h3>
+        <p>In-house platform where department agents — sales, finance, auditing, inventory, procurement, HR, admin and more — are coordinated by a central orchestrator, alongside an action-taking assistant that boosts day-to-day productivity. Used daily across branches, with ERP access only through a secured MCP gateway.</p>
+        <ul class="stack mono"><li>LangGraph</li><li>AWS Bedrock</li><li>MCP</li><li>SAP Business One</li></ul>
+      </article>
+
+      <article class="card featured wide">
+        <div class="card-top">
+          <span class="card-index mono">CodvikScribe</span>
+          <span class="card-label mono">Healthcare · Agentic AI</span>
+        </div>
+        <h3>InstaSync — AI Clinical Workflow &amp; SOAP Generation</h3>
+        <p>Agent-based system for end-to-end clinical workflows: LangGraph agents reason across medical context, RAG retrieves similar historical cases, and structured-output pipelines generate SOAP notes — cutting documentation time for clinical staff. Long-running inference runs on an async Celery + Redis architecture.</p>
+        <ul class="stack mono"><li>LangGraph</li><li>RAG</li><li>FastAPI</li><li>Celery</li><li>Redis</li><li>Elasticsearch</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="card-index mono">Five Moons</span>
+          <span class="card-label mono">Conversational AI</span>
+        </div>
+        <h3>Bilingual WhatsApp AI Assistant</h3>
+        <p>Arabic/English assistant (text and voice) that quotes services, collects card or bank-transfer payments, and creates the customer → quotation → invoice chain in SAP B1 with ZATCA e-invoice tracking.</p>
+        <ul class="stack mono"><li>WhatsApp API</li><li>AWS Transcribe</li><li>Payments</li><li>ZATCA</li></ul>
+      </article>
+
+      <article class="card featured wide">
+        <div class="card-top">
+          <span class="card-label mono">Computer Vision</span>
+        </div>
+        <h3>Impact Health AI — Nutrition Intelligence</h3>
+        <p>Food recognition and nutrition tracking with EfficientNet V2S fine-tuned on Food-101 (~89% accuracy), plus barcode scanning and label OCR — served in production on AWS.</p>
+        <ul class="stack mono"><li>EfficientNet V2S</li><li>FastAPI</li><li>OCR</li><li>AWS</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="card-index mono">Five Moons</span>
+          <span class="card-label mono">LLM Automation</span>
+        </div>
+        <h3>Email-to-Lead Pipeline</h3>
+        <p>An LLM classifies incoming requests, matches them to existing ERP customers, and routes each lead to the right branch and salesperson.</p>
+        <ul class="stack mono"><li>LLMs</li><li>Structured outputs</li><li>ERP</li></ul>
+      </article>
+
+      <article class="card featured">
+        <div class="card-top">
+          <span class="card-index mono">Open source</span>
+          <span class="card-label mono">AI Agents · Business Analysis</span>
+        </div>
+        <h3>Business Analysis Agent</h3>
+        <p>Ask a business question in plain English; a Claude agent explores the operations database through guarded read-only SQL (read-only connection, SELECT-only authorizer, row and time limits), charts what matters and returns findings, recommendations and every query it ran. Scores 10/10 on an evaluation checked against database ground truth at about $0.04 per question — and, unprompted, traced a no-show spike to a technician shortage.</p>
+        <ul class="stack mono"><li>Claude</li><li>Tool use</li><li>SQLite</li><li>Evals</li><li>Matplotlib</li></ul>
+        <a class="card-link" href="https://github.com/shijasmon81/business-analysis-agent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg> View on GitHub</a>
+      </article>
+
+      <article class="card featured wide">
+        <div class="card-top">
+          <span class="card-index mono">Open source</span>
+          <span class="card-label mono">Reinforcement Learning</span>
+        </div>
+        <h3>RL Inventory Agent</h3>
+        <p>PPO agent that decides daily reorder quantities in a simulated warehouse with promotions and supplier delays. Every order passes a safety guard that enforces capacity and budget limits and logs each intervention. On 50 unseen scenarios it earns 4% more profit than a tuned (s, S) policy, serves more demand (98.8% vs 97.3%) and holds 10% less stock.</p>
+        <ul class="stack mono"><li>Stable-Baselines3</li><li>Gymnasium</li><li>PyTorch</li><li>Streamlit</li></ul>
+        <a class="card-link" href="https://github.com/shijasmon81/rl-inventory-agent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg> View on GitHub</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="card-index mono">Open source</span>
+          <span class="card-label mono">NLP · Agentic AI</span>
+        </div>
+        <h3>Sentiment → Action Agent</h3>
+        <p>Arabic/English sentiment model triages feedback; Claude turns complaints into structured action plans with replies in the customer’s language. A policy engine runs safe steps, holds refunds for human approval and blocks the rest — on a live run: 22 actions automated, 3 held, 1 blocked.</p>
+        <ul class="stack mono"><li>Transformers</li><li>Claude</li><li>Pydantic</li></ul>
+        <a class="card-link" href="https://github.com/shijasmon81/sentiment-action-agent" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg> View on GitHub</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="card-label mono">RAG · Banking</span>
+        </div>
+        <h3>Enterprise Banking Knowledge Assistant</h3>
+        <p>Production RAG system for an enterprise banking client — document ingestion, embeddings and semantic retrieval over large internal knowledge bases, replacing manual lookup.</p>
+        <ul class="stack mono"><li>FastAPI</li><li>Elasticsearch</li><li>Claude</li><li>Docker</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="card-label mono">Video AI</span>
+        </div>
+        <h3>Testimonial Review — Video AI Moderation</h3>
+        <p>Pipeline that analyses user-generated video testimonials and uses LLM semantic understanding to flag off-topic or low-quality submissions, reducing manual review.</p>
+        <ul class="stack mono"><li>LLMs</li><li>Python</li><li>FastAPI</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="card-label mono">Fine-tuning</span>
+        </div>
+        <h3>LLaMA 1B Fine-Tuning</h3>
+        <p>PEFT/LoRA fine-tune of LLaMA 1B for structured content generation and task planning, with a training pipeline optimised for low-VRAM hardware.</p>
+        <ul class="stack mono"><li>PEFT</li><li>LoRA</li><li>Hugging Face</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section reveal">
+    <div class="section-head">
+      <h2>Expertise</h2>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h3>LLM Fundamentals</h3>
+        <ul class="tags">
+          <li>Transformers</li><li>Prompt engineering</li><li>Structured outputs</li><li>Fine-tuning (PEFT / LoRA)</li><li>Model selection &amp; cost control</li><li>GPT · Claude · LLaMA</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>RAG &amp; Retrieval</h3>
+        <ul class="tags">
+          <li>Embeddings</li><li>Chunking strategy</li><li>Metadata filtering</li><li>Reranking</li><li>Token-efficient context</li><li>Elasticsearch · FAISS · ChromaDB</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>AI Agents &amp; Orchestration</h3>
+        <ul class="tags">
+          <li>LangGraph</li><li>LangChain</li><li>MCP servers</li><li>Multi-agent orchestration</li><li>Tool use</li><li>Human-in-the-loop approvals</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Evaluation &amp; Observability</h3>
+        <ul class="tags">
+          <li>Baselines &amp; held-out tests</li><li>Output validation</li><li>Confidence scoring</li><li>Audit logging</li><li>Error analysis</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>AI System Design</h3>
+        <ul class="tags">
+          <li>Agentic architectures</li><li>Async inference (Celery + Redis)</li><li>Multi-region LLM fallback</li><li>Cost-based model routing</li><li>Distributed systems</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>AI Security</h3>
+        <ul class="tags">
+          <li>Prompt-injection defense</li><li>Policy engines &amp; guardrails</li><li>Secured MCP gateways</li><li>Approval for high-risk actions</li><li>Data privacy</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Deployment &amp; Infrastructure</h3>
+        <ul class="tags">
+          <li>AWS Bedrock</li><li>EC2 · S3 · Lambda · ECS</li><li>Docker</li><li>CI/CD</li><li>Test-first releases</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Backend Engineering</h3>
+        <ul class="tags">
+          <li>Python</li><li>FastAPI</li><li>Django · Flask</li><li>REST microservices</li><li>Redis</li><li>MongoDB · MySQL</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Machine &amp; Deep Learning</h3>
+        <ul class="tags">
+          <li>PyTorch</li><li>TensorFlow</li><li>Hugging Face</li><li>Reinforcement learning</li><li>Computer vision</li><li>NLP &amp; sentiment analysis</li><li>CNNs · LSTM · GANs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education" class="section reveal">
+    <div class="section-head">
+      <h2>Education &amp; Certifications</h2>
+    </div>
+    <div class="edu-grid">
+      <div>
+        <ul class="edu-list">
+          <li>
+            <span class="mono">2026 — 2028</span>
+            <strong>MBA, Artificial Intelligence</strong>
+            <p>Amrita University (Amrita Online) · in progress</p>
+          </li>
+          <li>
+            <span class="mono">2019 — 2022</span>
+            <strong>Bachelor of Computer Applications</strong>
+            <p>Nehru Arts and Science College</p>
+          </li>
+        </ul>
+      </div>
+      <ul class="cert-list">
+        <li>LLM Engineering: Master AI, Large Language Models &amp; Agents</li>
+        <li>DevOps Foundations: Continuous Delivery / Continuous Integration</li>
+        <li>Designing Blockchain Solutions using Amazon Managed Blockchain</li>
+        <li>Introduction to IoT</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section reveal">
+    <div class="contact">
+      <span class="kicker mono">Contact</span>
+      <h2>Let's build something intelligent.</h2>
+      <p>Open to conversations on applied AI, LLM systems and enterprise automation.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="mailto:shijasmon285@gmail.com">shijasmon285@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/shijasmon-h/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> Shijasmon H</p>
+  <p class="footer-links">
+    <a href="https://www.linkedin.com/in/shijasmon-h/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/shijasmon81" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:shijasmon285@gmail.com">Email</a>
   </p>
 </footer>
-
 
 <script src="./script.js"></script>
 </body>

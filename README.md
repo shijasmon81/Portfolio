@@ -1,90 +1,43 @@
+# Shijasmon H — Portfolio
 
+Personal portfolio of **Shijasmon H**, AI Engineer working on agentic AI, LLMs and RAG for enterprise operations (AWS · LangGraph · MCP).
 
-```markdown
-# 💼 Personal Portfolio Website
+**Live site:** https://shijasmon81.github.io/Portfolio/
 
-A clean, responsive **portfolio website** built using **HTML, CSS, and JavaScript** to showcase my skills, projects, resume, and contact information. The website is deployed using **GitHub Pages** for fast and free hosting.
+## Features
 
----
+- Animated neural-network background (canvas), sharp on high-DPI screens, pauses when the tab is hidden
+- Sections: About, Experience timeline, Selected Work, Toolkit, Education & Certifications, Contact
+- Light and dark themes (follows the system setting, with a manual toggle)
+- Responsive layout with a mobile menu
+- Respects `prefers-reduced-motion`; content stays visible without JavaScript
 
-## 🔗 Live Demo
+## Tech
 
-> 📍 [View Portfolio](https://surl.li/gaphfz)  
-
----
-
-## 📌 Features
-
-- 🧑‍💼 About Me section with professional background
-- 🛠️ Skills and technology stack overview
-- 💻 Projects gallery with descriptions and links
-- 📄 Resume download or view section
-- 📬 Contact form or contact information
-- ⚙️ Fully responsive and mobile-friendly layout
-
----
-
-## 🛠️ Technologies Used
-
-| Tech         | Purpose                  |
-|--------------|--------------------------|
-| HTML         | Page structure           |
-| CSS          | Styling and responsiveness |
-| JavaScript   | Interactivity (optional) |
-| GitHub Pages | Static site hosting      |
-
----
-
-## 📂 Folder Structure
+Plain HTML, CSS and JavaScript — no build step. Hosted on GitHub Pages.
 
 ```
+.
+├── index.html   # Page content
+├── styles.css   # Theme tokens, layout, responsive rules
+└── script.js    # Theme toggle, nav, scroll reveal, background animation
+```
 
-portfolio/
-├── index.html        # Main homepage
-├── style.css         # Main stylesheet
-├── script.js         # JavaScript for UI features
-└── images/           # Images, icons, and other media
+## Run locally
 
-````
+Open `index.html` in a browser, or serve the folder:
 
----
-
-## 🚀 Deployment on GitHub Pages
-
-### 1. Push code to a GitHub repository
 ```bash
-git init
-git add .
-git commit -m "Initial commit"
-git remote add origin https://github.com/yourusername/portfolio.git
-git push -u origin main
-````
-
-### 2. Enable GitHub Pages
-
-* Go to your repository on GitHub
-* Click on **Settings > Pages**
-* Under **Source**, select `main` branch and `/ (root)`
-* GitHub will provide a live URL:
-  `https://yourusername.github.io/portfolio/`
-
----
-
-
-
-
-## 👤 Author
-
-**Shijasmon**
-Feel free to connect with me via [LinkedIn](https://www.linkedin.com/in/shijasmon-h-26533918b/) or \[[email@example.com](mailto:shijasmonh@gmail.com)].
-
-> © 2025 Shijasmon. All rights reserved.
-
+python3 -m http.server 8000
+# then visit http://localhost:8000
 ```
 
----
+## Deploy
 
-### ✅ Tips:
-- Replace `yourusername` with your GitHub username.
-- Add `CNAME` file if you use a custom domain.
-- You can include GitHub stats or badges if desired.
+Push to `main`; GitHub Pages serves the repository root (Settings → Pages → Branch: `main`, `/ (root)`).
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/shijasmon-h](https://www.linkedin.com/in/shijasmon-h/)
+- GitHub: [github.com/shijasmon81](https://github.com/shijasmon81)
+- Email: [shijasmon285@gmail.com](mailto:shijasmon285@gmail.com)
